@@ -1,0 +1,50 @@
+
+body {
+    background-color: #868686;
+    padding: 20px;
+}
+h1 {
+    color: white;
+    text-align: center;
+    margin-bottom: 10px;
+}
+hr {
+    width: 100px;
+    border: 2px solid yellow;
+    margin: 10px auto 20px auto;
+}
+form {
+    background-color: white;
+    padding: 20px;
+    max-width: 500px;
+    margin: auto;
+    border-radius: 5px;
+}
+label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    color: #000;
+}
+input,
+select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+}
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: yellow;
+    border: none;
+    color: black;
+    font-weight: bold;
+    margin-top: 10px;
+}
+footer {
+    text-align: center;
+    margin-top: 20px;
+    color: white;
+    font-size: 12px;
+}
