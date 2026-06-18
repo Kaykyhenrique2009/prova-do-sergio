@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 @import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -67,4 +68,44 @@ footer {
     text-align: center;
     padding: 14px;
     font-size: 12px;
+=======
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    text-align: center;
+    padding-top: 80px;
+}
+h1{
+    color: #005aa7;
+}
+
+hr{
+    width: 250px;
+    margin-bottom: 30px;
+}
+input{
+    width: 280px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+button{
+    width: 300px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #005aa7;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+button:hover{
+    background-color: #004080;
+}
+footer{
+    margin-top: 50px;
+    color: #666;
+    font-size: 14px;
+>>>>>>> 9a97600e13200a3430931626fa0960ff654aee2e
 }

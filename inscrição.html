@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscrição na Prova - ENEM</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <!-- O cabeçalho se repete para manter a identidade visual global -->
+    <header>
+        <h1>Portal ENEM</h1>
+        <nav>
+            <a href="painel.html">Painel Principal</a>
+            <a href="cursos.html">Verificação de Cursos</a>
+            <a href="inscricao.html">Inscrição</a>
+            <a href="login.html" class="btn-sair">Sair</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="box-container">
+            <h3 style="text-align: center; margin-bottom: 20px;">Formulário de Inscrição</h3>
+            <form id="form-inscricao" novalidate>
+                <div class="form-group">
+                    <label for="lingua">Língua Estrangeira:</label>
+                    <select id="lingua" required>
+                        <option value="">-- Selecione --</option>
+                        <option value="Inglês">Inglês</option>
+                        <option value="Espanhol">Espanhol</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="estado">Estado:</label>
+                    <select id="estado" required>
+                        <option value="">-- Selecione o Estado --</option>
+                        <option value="SP">São Paulo</option>
+                        <option value="RJ">Rio de Janeiro</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="cidade">Cidade:</label>
+                    <select id="cidade" required>
+                        <option value="">-- Selecione a Cidade --</option>
+                        <option value="São Paulo">São Paulo</option>
+                        <option value="Rio de Janeiro">Rio de Janeiro</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="atendimento">Necessita de atendimento especializado?</label>
+                    <select id="atendimento" required>
+                        <option value="">-- Selecione --</option>
+                        <option value="Sim">Sim</option>
+                        <option value="Não">Não</option>
+                    </select>
+                </div>
+                <div class="form-group" id="grupo-especializado" style="display: none;">
+                    <label for="necessidade">Informe sua necessidade especializada:</label>
+                    <input type="text" id="necessidade" placeholder="Ex: Prova em Braille, Sala adaptada">
+                </div>
+                <button type="submit" class="btn-acao">Confirmar Inscrição</button>
+            </form>
+            <div id="feedback-mensagem" class="mensagem"></div>
+        </div>
+    </main>
+
+    <footer>
+        <p>2026 - Área do Candidato ENEM</p>
+    </footer>
+</body>
+</html>

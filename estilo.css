@@ -1,4 +1,4 @@
-/* Configurações Reset e Cores Globais */
+
 * {
     margin: 0;
     padding: 0;
@@ -9,16 +9,16 @@
 body {
     background-color: #f4f6f9;
     color: #333;
-    padding-top: 80px; /* Evita que o cabeçalho fixo cubra o conteúdo */
-    padding-bottom: 60px; /* Evita que o rodapé fixo cubra o conteúdo */
+    padding-top: 80px; 
+    padding-bottom: 60px; 
     min-height: 100vh;
     display: flex;
     flex-direction: column;
 }
 
-/* Cabeçalho Fixo */
+
 header {
-    background-color: #002F6C; /* Azul Escuro */
+    background-color: #002F6C;
     color: #ffffff;
     position: fixed;
     top: 0;
@@ -46,14 +46,13 @@ header nav a {
 }
 
 header nav a:hover {
-    color: #FFD700; /* Destaque Amarelo */
+    color: #FFD700;
 }
 
 header nav a.btn-sair {
     color: #ff4d4d;
 }
 
-/* Conteúdo Principal */
 main {
     flex: 1;
     padding: 40px 20px;
@@ -63,9 +62,8 @@ main {
     justify-content: center;
 }
 
-/* Rodapé Fixo */
 footer {
-    background-color: #001F4D; /* Azul Escuro mais fechado */
+    background-color: #001F4D;
     color: #ffffff;
     position: fixed;
     bottom: 0;
@@ -79,7 +77,6 @@ footer {
     z-index: 1000;
 }
 
-/* Estilizações Comuns (Cards e Formulários) */
 .card-container {
     display: flex;
     gap: 20px;
@@ -104,11 +101,10 @@ footer {
 
 .card:hover {
     transform: translateY(-5px);
-    background-color: #FFD700; /* Destaque Amarelo */
+    background-color: #FFD700; 
     color: #002F6C;
 }
 
-/* Formulários e Filtros */
 .box-container {
     background-color: #ffffff;
     padding: 30px;
@@ -137,7 +133,7 @@ select, input[type="text"] {
 }
 
 button.btn-acao {
-    background-color: #28a745; /* Destaque Verde */
+    background-color: #28a745;
     color: white;
     border: none;
     padding: 12px;
@@ -154,7 +150,6 @@ button.btn-acao:hover {
     background-color: #218838;
 }
 
-/* Mensagens de Feedback */
 .mensagem {
     margin-top: 15px;
     font-weight: bold;
@@ -163,7 +158,6 @@ button.btn-acao:hover {
 .erro { color: #dc3545; }
 .sucesso { color: #28a745; }
 
-/* Lista de Cursos Dinâmica */
 #lista-cursos {
     margin-top: 20px;
     list-style: none;
