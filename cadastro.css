@@ -1,0 +1,67 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #e7e7e7;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #004b87;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.formulario {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+}
+
+h2 { margin-bottom: 16px; color: #004b87; }
+
+input, select {
+    padding: 8px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    margin-top: 4px;
+}
+
+button {
+    margin-top: 10px;
+    padding: 10px 24px;
+    width: 300px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#btnSalvar {
+    background-color: #f1a400;
+    color: white;
+}
+
+#btnVoltar {
+    background-color: #004b87;
+    color: white;
+}
+
+.erro {
+    color: #e74c3c;
+    font-size: 12px;
+}
+
+footer {
+    background-color: #004b87;
+    color: white;
+    text-align: center;
+    padding: 14px;
+    font-size: 12px;
+}

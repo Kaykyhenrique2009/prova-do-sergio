@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - ENEM</title>
+    <link rel="stylesheet" href="cadastro.css">
+</head>
+<body>
+    <header>
+        <h1>Portal do Candidato - ENEM</h1>
+    </header>
+    <div class="formulario">
+        <h2>Ficha de Inscrição</h2>
+        Nome Completo:<br>
+        <input type="text" id="nome" required><br><br>
+        E-mail:<br>
+        <input type="email" id="email" required><br><br>
+        Telefone:<br>
+        <input type="number" id="telefone" required><br><br>
+        Nome da Mãe:<br>
+        <input type="text" id="nomeMae" required><br><br>
+        Nome do Pai:<br>
+        <input type="text" id="nomePai" required><br><br>
+        Endereço (Rua/Avenida):<br>
+        <input type="text" id="endereco" required><br><br>
+        Número:<br>
+        <input type="text" id="numero" required><br><br>
+        Cidade:<br>
+        <input type="text" id="cidade" required><br><br>
+        Estado:<br>
+        <input type="text" id="estado" required><br><br>
+        País:<br>
+        <input type="text" id="pais" required><br><br>
+        Situação do Ensino Médio:<br>
+        <select id="situacao" required>
+            <option value="">Selecione...</option>
+            <option value="concluiu">Já conclui</option>
+            <option value="cursando">Estou cursando</option>
+        </select><br><br>
+        Tipo de Escola:<br>
+        <select id="escola" required>
+            <option value="">Selecione...</option>
+            <option value="publica">Pública</option>
+            <option value="privada">Privada</option>
+        </select><br><br>
+        Senha:<br>
+        <input type="password" id="senha" required minlength="8"><br>
+        <span id="erro-senha" class="erro"></span><br><br>
+        Confirmar Senha:<br>
+        <input type="password" id="confirmarSenha" required><br>
+        <span id="erro-confirmar" class="erro"></span><br><br>
+        <button type="submit" id="btnSalvar">Salvar Inscrição</button>
+        <button id="btnVoltar">Voltar</button>
+    </div>
+    <footer>direitos autorais kayky henrique</footer>
+    <script src="cadastro.js"></script>
+</body>
+</html>

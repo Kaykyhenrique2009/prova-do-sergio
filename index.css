@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #e7e7e7;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #004b87;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.formulario {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+input {
+    padding: 10px;
+    width: 300px;
+    margin-top: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+button {
+    margin-top: 12px;
+    padding: 10px 24px;
+    width: 300px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#btnEntrar {
+    background-color: #f1a400;
+    color: white;
+}
+
+#btnCadastro {
+    background-color: #28a745;
+    color: white;
+}
+
+.erro {
+    color: #e74c3c;
+    font-size: 12px;
+}
+
+footer {
+    background-color: #004b87;
+    color: white;
+    text-align: center;
+    padding: 14px;
+    font-size: 12px;
+}
